@@ -1,3 +1,4 @@
+Based on LabSound, add multi track edit functions.
 
 
 ![macOS](https://github.com/LabSound/LabSound/actions/workflows/cmake-macos.yml/badge.svg)
