@@ -1,0 +1,134 @@
+########################################
+# Build artifacts
+########################################
+# 通用编译输出
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+
+# Debug symbols
+*.pdb
+*.dSYM/
+*.dSYM.zip
+
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+/bin/
+/lib/
+/dist/
+
+########################################
+# CMake
+########################################
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+########################################
+# Make / Ninja
+########################################
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+########################################
+# IDE / Editor
+########################################
+# VSCode
+.vscode/
+
+# CLion / JetBrains
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.vcxproj*
+*.sln
+*.filters
+*.user
+
+# Xcode
+*.xcworkspace
+*.xcodeproj
+DerivedData/
+
+########################################
+# OS junk
+########################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+########################################
+# Logs & temp
+########################################
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*~
+
+########################################
+# Audio / Video files (DO NOT COMMIT)
+########################################
+# Audio
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.m4a
+*.opus
+*.pcm
+
+# Video
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.flv
+*.ts
+*.yuv
+*.m4v
+
+########################################
+# Media intermediate files
+########################################
+*.raw
+*.y4m
+*.ivf
+*.hevc
+*.h264
+
+########################################
+# Python / tooling artifacts (if mixed)
+########################################
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+########################################
+# Git / misc
+########################################
+*.patch
+*.diff
